@@ -1,0 +1,2 @@
+- Enhancement : Adding/fixing values based on existing fields in our data.
+- Enrichment : Adding data in our data-set by requesting an external source.
